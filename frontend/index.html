@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Semantic Real Estate Search</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 30px;
+      font-size: 2.5em;
+    }
+
+    .searchbar {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    #searchText {
+      flex: 1;
+      padding: 15px 20px;
+      font-size: 16px;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      transition: all 0.3s;
+    }
+
+    #searchText:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    button {
+      padding: 15px 40px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    #tips {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      border-left: 4px solid #667eea;
+      line-height: 1.8;
+      color: #555;
+    }
+
+    #tips b {
+      color: #667eea;
+    }
+
+    .result-count {
+      text-align: center;
+      font-size: 1.2em;
+      color: #667eea;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    #output {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      border: 1px solid #e0e0e0;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      background: white;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    .card-img-top {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .card-body h5 {
+      color: #333;
+      margin-bottom: 15px;
+      font-size: 1.3em;
+      line-height: 1.4;
+    }
+
+    .card-body p {
+      margin: 10px 0;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    .card-body p strong {
+      color: #667eea;
+      font-size: 1.1em;
+    }
+
+    .description {
+      color: #888 !important;
+      font-size: 0.95em;
+      margin-bottom: 15px !important;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      background: #667eea;
+      color: white;
+      border-radius: 20px;
+      font-size: 0.85em;
+      margin-right: 5px;
+      margin-bottom: 10px;
+    }
+
+    .badge-category {
+      background: #764ba2;
+    }
+
+    .text-center {
+      text-align: center;
+      padding: 40px;
+      font-size: 1.2em;
+    }
+
+    .text-danger {
+      color: #dc3545;
+    }
+
+    .text-warning {
+      color: #ffc107;
+    }
+
+    @media (max-width: 768px) {
+      #output {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 1.8em;
+      }
+
+      .searchbar {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>🔍 Tìm kiếm Bất động sản (Semantic Web)</h1>
+
+    <div class="searchbar">
+      <input id="searchText" type="text"
+        placeholder="VD: thuê căn hộ 2 pn 80m thanh xuân hà nội 15 triệu full nội thất / mua nhà phố 3 tầng quận 1 tp hcm 10 tỷ" />
+      <button onclick="runQuery()">🔎 Tìm kiếm</button>
+    </div>
+
+    <div id="tips">
+      <strong>💡 Hướng dẫn tìm kiếm:</strong><br>
+      • <b>Loại giao dịch:</b> "thuê", "mua", "muốn thuê", "tìm mua", "cho thuê", "bán"<br>
+      • <b>Loại BĐS:</b> "nhà phố", "căn hộ", "chung cư", "biệt thự"<br>
+      • <b>Giá:</b> "15 triệu", "3 tỷ", "15tr", "2.5 ty", "từ 10 đến 20 triệu"<br>
+      • <b>Diện tích:</b> "80m", "100m2", "từ 50 đến 100m2", "trên 200m2"<br>
+      • <b>Chi tiết:</b> "2 phòng ngủ", "3 pn", "3 tầng", "full nội thất"<br>
+      • <b>Địa điểm:</b> "TP.HCM", "Hà Nội", "Quận 7", "Thanh Xuân", "Đà Nẵng", "Huế", "Bình Dương"<br>
+      • <b>Kết hợp:</b> "thuê căn hộ 2pn 80m quận 7 tp.hcm 15 triệu full nội thất"
+    </div>
+
+    <div id="output">
+      <p class='text-center'>⏳ Đang tải dữ liệu...</p>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+
+</html>

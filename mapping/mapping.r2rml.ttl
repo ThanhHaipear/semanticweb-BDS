@@ -1,0 +1,33 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix re: <https://example.com/realestate#> .
+
+<#ListingMapping>
+  rr:logicalTable [
+    rr:sqlQuery """
+      SELECT 
+        id,
+        tieu_de,
+        mo_ta,
+        gia,
+        dia_chi,
+        hinh_anh,
+        loai_giao_dich_id AS txTypeId,
+        category_id AS categoryId,
+        ngay_tao
+      FROM BaiDang
+    """
+  ];
+
+  rr:subjectMap [
+    rr:template "https://example.com/realestate#Listing_{id}";
+    rr:class re:Listing
+  ];
+
+  rr:predicateObjectMap [ rr:predicate re:title ; rr:objectMap [ rr:column "tieu_de" ] ];
+  rr:predicateObjectMap [ rr:predicate re:description ; rr:objectMap [ rr:column "mo_ta" ] ];
+  rr:predicateObjectMap [ rr:predicate re:priceValue ; rr:objectMap [ rr:column "gia" ] ];
+  rr:predicateObjectMap [ rr:predicate re:address ; rr:objectMap [ rr:column "dia_chi" ] ];
+  rr:predicateObjectMap [ rr:predicate re:image ; rr:objectMap [ rr:column "hinh_anh" ] ];
+  rr:predicateObjectMap [ rr:predicate re:txTypeId ; rr:objectMap [ rr:column "txTypeId" ] ];
+  rr:predicateObjectMap [ rr:predicate re:categoryId ; rr:objectMap [ rr:column "categoryId" ] ];
+  rr:predicateObjectMap [ rr:predicate re:createdDate ; rr:objectMap [ rr:column "ngay_tao" ] ] .

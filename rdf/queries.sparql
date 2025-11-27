@@ -1,0 +1,14 @@
+PREFIX re: <https://example.com/realestate#>
+
+SELECT ?listing ?title ?address ?priceValue ?description ?image ?txTypeId ?categoryId
+WHERE {
+  ?listing a re:Listing ;
+           re:title ?title ;
+           re:address ?address ;
+           re:priceValue ?priceValue ;
+           re:description ?description ;
+           re:txTypeId ?txTypeId ;
+           re:categoryId ?categoryId .
+  OPTIONAL { ?listing re:image ?image . }
+}
+ORDER BY ASC(?priceValue)

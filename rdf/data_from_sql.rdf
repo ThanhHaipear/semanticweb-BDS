@@ -1,0 +1,1029 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_7">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5500000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_8">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_9">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5500000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_10">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_11">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25000000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_12">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_13">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8500000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_14">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_15">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_16">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7000000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_17">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6200000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_18">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_19">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3200000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_20">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_21">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2800000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_22">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">16000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_23">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_24">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7900000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_25">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">21000000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_26">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">17000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_27">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6500000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_28">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">55000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_29">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_30">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5600000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_31">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9500000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_32">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_33">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32000000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_34">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_35">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9200000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_36">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_37">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5800000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_38">
+	<priceValue xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">24000000.00</priceValue>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_7">
+	<address xmlns="https://example.com/realestate#">123 Trần Duy Hưng, Cầu Giấy, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_8">
+	<address xmlns="https://example.com/realestate#">72A Nguyễn Trãi, Thanh Xuân, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_9">
+	<address xmlns="https://example.com/realestate#">123 Trần Duy Hưng, Cầu Giấy, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_10">
+	<address xmlns="https://example.com/realestate#">72A Nguyễn Trãi, Thanh Xuân, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_11">
+	<address xmlns="https://example.com/realestate#">12 Lạc Long Quân, Tây Hồ, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_12">
+	<address xmlns="https://example.com/realestate#">45 Lê Lợi, Quận 1, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_13">
+	<address xmlns="https://example.com/realestate#">208 Nguyễn Hữu Cảnh, Bình Thạnh, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_14">
+	<address xmlns="https://example.com/realestate#">91 Nguyễn Hữu Cảnh, Bình Thạnh, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_15">
+	<address xmlns="https://example.com/realestate#">22 Nguyễn Văn Linh, Quận 7, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_16">
+	<address xmlns="https://example.com/realestate#">56 Trường Chinh, Tân Bình, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_17">
+	<address xmlns="https://example.com/realestate#">159 Xa Lộ Hà Nội, Thảo Điền, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_18">
+	<address xmlns="https://example.com/realestate#">95 Nguyễn Văn Linh, Hải Châu, Đà Nẵng</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_19">
+	<address xmlns="https://example.com/realestate#">18 Phạm Hùng, Nam Từ Liêm, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_20">
+	<address xmlns="https://example.com/realestate#">Khu đô thị Ciputra, Tây Hồ, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_21">
+	<address xmlns="https://example.com/realestate#">KDC Hòa Lợi, Thủ Dầu Một, Bình Dương</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_22">
+	<address xmlns="https://example.com/realestate#">232 Phạm Văn Đồng, Bắc Từ Liêm, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_23">
+	<address xmlns="https://example.com/realestate#">45 Lạch Tray, Ngô Quyền, Hải Phòng</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_24">
+	<address xmlns="https://example.com/realestate#">Phú Thượng, Tây Hồ, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_25">
+	<address xmlns="https://example.com/realestate#">Long Biên, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_26">
+	<address xmlns="https://example.com/realestate#">458 Minh Khai, Hai Bà Trưng, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_27">
+	<address xmlns="https://example.com/realestate#">Nguyễn Xiển, Quận 9, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_28">
+	<address xmlns="https://example.com/realestate#">02 Trần Phú, Phường 3, Đà Lạt</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_29">
+	<address xmlns="https://example.com/realestate#">54 Trần Phú, Nha Trang, Khánh Hòa</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_30">
+	<address xmlns="https://example.com/realestate#">39 Nguyễn Văn Linh, Quận 7, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_31">
+	<address xmlns="https://example.com/realestate#">23 Nguyễn Hoàng, Quận 2, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_32">
+	<address xmlns="https://example.com/realestate#">132 Bến Vân Đồn, Quận 4, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_33">
+	<address xmlns="https://example.com/realestate#">Khu du lịch Bãi Cháy, Hạ Long, Quảng Ninh</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_34">
+	<address xmlns="https://example.com/realestate#">15 Lê Lợi, TP. Huế</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_35">
+	<address xmlns="https://example.com/realestate#">59 Ngô Tất Tố, Bình Thạnh, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_36">
+	<address xmlns="https://example.com/realestate#">Cẩm Phô, Hội An, Quảng Nam</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_37">
+	<address xmlns="https://example.com/realestate#">Khu đô thị Văn Quán, Hà Đông, Hà Nội</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_38">
+	<address xmlns="https://example.com/realestate#">02 Lê Thước, Thảo Điền, TP.HCM</address>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_7">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_8">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_9">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_10">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_11">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_12">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_13">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_14">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_15">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_16">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_17">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_18">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_19">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_20">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_21">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_22">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_23">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_24">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_25">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_26">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_27">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_28">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_29">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_30">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_31">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_32">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_33">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_34">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_35">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_36">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_37">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_38">
+	<rdf:type rdf:resource="https://example.com/realestate#Listing"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_7">
+	<description xmlns="https://example.com/realestate#">Nhà 3 tầng, gần trường học, diện tích 60m², hướng Đông Nam.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_8">
+	<description xmlns="https://example.com/realestate#">Full nội thất cao cấp, 2 phòng ngủ, 90m², tầng trung.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_9">
+	<description xmlns="https://example.com/realestate#">Nhà 3 tầng, 60m², gần trường học, hướng Đông Nam.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_10">
+	<description xmlns="https://example.com/realestate#">Full nội thất cao cấp, 2 phòng ngủ, 90m², tầng trung.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_11">
+	<description xmlns="https://example.com/realestate#">Biệt thự 3 tầng, hồ bơi riêng, 300m², nội thất châu Âu.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_12">
+	<description xmlns="https://example.com/realestate#">Nhà phố 2 tầng, 90m², gần phố đi bộ Nguyễn Huệ, đầy đủ nội thất.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_13">
+	<description xmlns="https://example.com/realestate#">Căn hộ 3 phòng ngủ, 120m², tầng 25, view sông, nội thất gỗ.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_14">
+	<description xmlns="https://example.com/realestate#">Căn hộ 2 phòng ngủ, 85m², tầng 10, đầy đủ tiện nghi.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_15">
+	<description xmlns="https://example.com/realestate#">Biệt thự 2 tầng, sân vườn 200m², có gara, gần Crescent Mall.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_16">
+	<description xmlns="https://example.com/realestate#">Nhà 4 tầng, diện tích 80m², khu dân cư an ninh.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_17">
+	<description xmlns="https://example.com/realestate#">Căn hộ 2PN, 75m², tầng cao, view Landmark 81.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_18">
+	<description xmlns="https://example.com/realestate#">Nhà 3 tầng, mặt tiền đường Nguyễn Văn Linh, 100m².</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_19">
+	<description xmlns="https://example.com/realestate#">Căn hộ 2PN, 75m², tầng 15, hướng Đông.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_20">
+	<description xmlns="https://example.com/realestate#">Biệt thự 3 tầng, diện tích 250m², full nội thất, gần UNIS.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_21">
+	<description xmlns="https://example.com/realestate#">Nhà mới xây 1 trệt 2 lầu, 120m², khu dân cư Hòa Lợi.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_22">
+	<description xmlns="https://example.com/realestate#">Căn hộ 3PN, 100m², tầng 12, gần hồ điều hòa.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_23">
+	<description xmlns="https://example.com/realestate#">Nhà 2 tầng, 100m², trung tâm Lạch Tray, thích hợp làm VP.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_24">
+	<description xmlns="https://example.com/realestate#">Căn hộ 3PN, 120m², tầng 18, nội thất sang trọng.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_25">
+	<description xmlns="https://example.com/realestate#">Biệt thự 2 tầng, 280m², sân vườn, hồ điều hòa, full nội thất.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_26">
+	<description xmlns="https://example.com/realestate#">2PN, 85m², tầng 20, view sông, đầy đủ nội thất.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_27">
+	<description xmlns="https://example.com/realestate#">Nhà 3 tầng, 5x20m, khu dân cư an ninh, gần Vinhomes Grand Park.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_28">
+	<description xmlns="https://example.com/realestate#">Biệt thự nghỉ dưỡng 400m², 5PN, sân vườn, view đồi thông.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_29">
+	<description xmlns="https://example.com/realestate#">Nhà gần biển, 2 tầng, 150m², thích hợp mở homestay.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_30">
+	<description xmlns="https://example.com/realestate#">2PN, 75m², tầng 15, full nội thất, gần Q7.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_31">
+	<description xmlns="https://example.com/realestate#">Nhà mới xây, 4 tầng, 6x18m, gần Mega Market An Phú.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_32">
+	<description xmlns="https://example.com/realestate#">Căn hộ 2PN, 80m², tầng 12, ban công view Bitexco.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_33">
+	<description xmlns="https://example.com/realestate#">Biệt thự nghỉ dưỡng 500m², view biển, hồ bơi riêng.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_34">
+	<description xmlns="https://example.com/realestate#">Nhà cổ 2 tầng, 100m², gần sông Hương, nội thất gỗ.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_35">
+	<description xmlns="https://example.com/realestate#">Căn hộ 3PN, 120m², tầng cao, view Landmark 81.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_36">
+	<description xmlns="https://example.com/realestate#">Biệt thự cổ 3 tầng, 400m², sân vườn, view sông Thu Bồn.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_37">
+	<description xmlns="https://example.com/realestate#">Nhà 4 tầng, 80m², khu dân cư Văn Quán, hướng Nam.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_38">
+	<description xmlns="https://example.com/realestate#">Căn hộ 2PN, 85m², tầng 18, nội thất sang trọng.</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_7">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_8">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_9">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_10">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_11">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_12">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_13">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_14">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_15">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_16">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_17">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_18">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_19">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_20">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_21">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_22">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_23">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_24">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_25">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_26">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_27">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_28">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_29">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_30">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_31">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_32">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_33">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_34">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_35">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_36">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_37">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_38">
+	<categoryId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</categoryId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_7">
+	<title xmlns="https://example.com/realestate#">Bán nhà phố trung tâm Cầu Giấy</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_8">
+	<title xmlns="https://example.com/realestate#">Cho thuê căn hộ Royal City</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_9">
+	<title xmlns="https://example.com/realestate#">Bán nhà phố trung tâm Cầu Giấy</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_10">
+	<title xmlns="https://example.com/realestate#">Cho thuê căn hộ Royal City</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_11">
+	<title xmlns="https://example.com/realestate#">Bán biệt thự ven hồ Tây sang trọng</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_12">
+	<title xmlns="https://example.com/realestate#">Cho thuê nhà phố trung tâm Quận 1</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_13">
+	<title xmlns="https://example.com/realestate#">Bán căn hộ cao cấp Vinhomes Central Park</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_14">
+	<title xmlns="https://example.com/realestate#">Cho thuê căn hộ The Manor</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_15">
+	<title xmlns="https://example.com/realestate#">Cho thuê biệt thự Phú Mỹ Hưng</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_16">
+	<title xmlns="https://example.com/realestate#">Bán nhà phố Tân Bình</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_17">
+	<title xmlns="https://example.com/realestate#">Bán căn hộ Masteri Thảo Điền</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_18">
+	<title xmlns="https://example.com/realestate#">Cho thuê nhà phố Đà Nẵng</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_19">
+	<title xmlns="https://example.com/realestate#">Bán căn hộ FLC Green Home</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_20">
+	<title xmlns="https://example.com/realestate#">Cho thuê biệt thự Ciputra</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_21">
+	<title xmlns="https://example.com/realestate#">Bán nhà phố Bình Dương</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_22">
+	<title xmlns="https://example.com/realestate#">Cho thuê căn hộ An Bình City</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_23">
+	<title xmlns="https://example.com/realestate#">Cho thuê nhà phố Hải Phòng</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_24">
+	<title xmlns="https://example.com/realestate#">Bán căn hộ Sunshine City</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_25">
+	<title xmlns="https://example.com/realestate#">Bán biệt thự Vinhome Riverside</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_26">
+	<title xmlns="https://example.com/realestate#">Cho thuê căn hộ Times City</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_27">
+	<title xmlns="https://example.com/realestate#">Bán nhà phố Quận 9</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_28">
+	<title xmlns="https://example.com/realestate#">Cho thuê biệt thự Đà Lạt</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_29">
+	<title xmlns="https://example.com/realestate#">Cho thuê nhà phố Nha Trang</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_30">
+	<title xmlns="https://example.com/realestate#">Bán căn hộ Eco Green Sài Gòn</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_31">
+	<title xmlns="https://example.com/realestate#">Bán nhà phố Quận 2</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_32">
+	<title xmlns="https://example.com/realestate#">Cho thuê căn hộ Millennium</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_33">
+	<title xmlns="https://example.com/realestate#">Bán biệt thự Bãi Cháy Hạ Long</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_34">
+	<title xmlns="https://example.com/realestate#">Cho thuê nhà phố Huế</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_35">
+	<title xmlns="https://example.com/realestate#">Bán căn hộ City Garden</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_36">
+	<title xmlns="https://example.com/realestate#">Cho thuê biệt thự Hội An</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_37">
+	<title xmlns="https://example.com/realestate#">Bán nhà phố Hà Đông</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_38">
+	<title xmlns="https://example.com/realestate#">Cho thuê căn hộ Gateway Thảo Điền</title>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_7">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-12T23:09:18.670</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_8">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-12T23:09:18.670</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_9">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_10">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_11">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_12">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_13">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_14">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_15">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_16">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_17">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_18">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_19">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_20">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_21">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_22">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_23">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_24">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_25">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_26">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_27">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_28">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_29">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_30">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_31">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_32">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_33">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_34">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_35">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_36">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_37">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_38">
+	<createdDate xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-15T11:15:40.437</createdDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_7">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_8">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_9">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_10">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_11">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_12">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_13">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_14">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_15">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_16">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_17">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_18">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_19">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_20">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_21">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_22">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_23">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_24">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_25">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_26">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_27">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_28">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_29">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_30">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_31">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_32">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_33">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_34">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_35">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_36">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_37">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</txTypeId>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://example.com/realestate#Listing_38">
+	<txTypeId xmlns="https://example.com/realestate#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</txTypeId>
+</rdf:Description>
+
+</rdf:RDF>

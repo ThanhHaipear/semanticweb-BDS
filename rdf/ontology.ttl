@@ -1,0 +1,121 @@
+@prefix :     <http://www.semanticweb.org/pc/ontologies/2025/9/untitled-ontology-2/> .
+@prefix re:   <https://example.com/realestate#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+#################################################################
+#  Ontology Header
+#################################################################
+<https://example.com/realestate>
+    rdf:type owl:Ontology ;
+    owl:versionIRI <https://example.com/realestate/v1> ;
+    rdfs:comment "Ontology mô hình hóa dữ liệu bất động sản Việt Nam"@vi .
+
+#################################################################
+#  Classes
+#################################################################
+re:Listing rdf:type owl:Class ;
+    rdfs:label "Bài đăng Bất động sản"@vi .
+
+re:Category rdf:type owl:Class ;
+    rdfs:label "Loại Bất động sản"@vi .
+
+re:TransactionType rdf:type owl:Class ;
+    rdfs:label "Loại giao dịch"@vi .
+
+re:User rdf:type owl:Class ;
+    rdfs:label "Người dùng"@vi .
+
+re:Feedback rdf:type owl:Class ;
+    rdfs:label "Phản hồi"@vi .
+
+#################################################################
+#  Object Properties
+#################################################################
+re:hasCategory rdf:type owl:ObjectProperty ;
+    rdfs:domain re:Listing ;
+    rdfs:range re:Category ;
+    rdfs:label "thuộc loại"@vi .
+
+re:hasTransactionType rdf:type owl:ObjectProperty ;
+    rdfs:domain re:Listing ;
+    rdfs:range re:TransactionType ;
+    rdfs:label "thuộc loại giao dịch"@vi .
+
+re:postedBy rdf:type owl:ObjectProperty ;
+    rdfs:domain re:Listing ;
+    rdfs:range re:User ;
+    rdfs:label "được đăng bởi"@vi .
+
+re:writtenBy rdf:type owl:ObjectProperty ;
+    rdfs:domain re:Feedback ;
+    rdfs:range re:User ;
+    rdfs:label "được viết bởi"@vi .
+
+#################################################################
+#  Datatype Properties
+#################################################################
+re:title rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:string ; rdfs:label "Tiêu đề"@vi .
+re:description rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:string ; rdfs:label "Mô tả"@vi .
+re:address rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:string ; rdfs:label "Địa chỉ"@vi .
+re:priceValue rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:decimal ; rdfs:label "Giá trị"@vi .
+re:area rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:decimal ; rdfs:label "Diện tích (m2)"@vi .
+re:bedrooms rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:integer ; rdfs:label "Số phòng ngủ"@vi .
+re:floors rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:integer ; rdfs:label "Số tầng"@vi .
+re:furnished rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:string ; rdfs:label "Tình trạng nội thất"@vi .
+re:image rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:anyURI ; rdfs:label "Ảnh"@vi .
+re:createdAt rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:dateTime .
+re:updatedAt rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:dateTime .
+re:txTypeId rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:integer .
+re:categoryId rdf:type owl:DatatypeProperty ; rdfs:domain re:Listing ; rdfs:range xsd:integer .
+
+#################################################################
+#  Categories
+#################################################################
+re:category_1 rdf:type re:Category ; re:categoryName "Nhà phố" .
+re:category_2 rdf:type re:Category ; re:categoryName "Căn hộ" .
+re:category_3 rdf:type re:Category ; re:categoryName "Biệt thự" .
+
+#################################################################
+#  Transaction Types
+#################################################################
+re:txType_1 rdf:type re:TransactionType ; re:typeName "bán" .
+re:txType_2 rdf:type re:TransactionType ; re:typeName "cho_thue" .
+
+#################################################################
+#  Listings (Sample subset — bạn vẫn giữ nguyên toàn bộ 38 cái)
+#################################################################
+re:listing_12 rdf:type re:Listing ;
+    re:title "Cho thuê nhà phố trung tâm Quận 1" ;
+    re:description "Nhà phố 2 tầng, 90m², gần phố đi bộ Nguyễn Huệ, đầy đủ nội thất." ;
+    re:address "45 Lê Lợi, Quận 1, TP.HCM" ;
+    re:priceValue 25000000.0 ;
+    re:area 90 ;
+    re:txTypeId 2 ;
+    re:categoryId 1 ;
+    re:hasTransactionType re:txType_2 ;
+    re:hasCategory re:category_1 .
+
+re:listing_13 rdf:type re:Listing ;
+    re:title "Bán căn hộ cao cấp Vinhomes Central Park" ;
+    re:description "Căn hộ 3 phòng ngủ, 120m², tầng 25, view sông, nội thất gỗ." ;
+    re:address "208 Nguyễn Hữu Cảnh, Bình Thạnh, TP.HCM" ;
+    re:priceValue 8500000000.0 ;
+    re:area 120 ;
+    re:txTypeId 1 ;
+    re:categoryId 2 ;
+    re:hasTransactionType re:txType_1 ;
+    re:hasCategory re:category_2 .
+
+re:listing_15 rdf:type re:Listing ;
+    re:title "Cho thuê biệt thự Phú Mỹ Hưng" ;
+    re:description "Biệt thự 2 tầng, sân vườn 200m², có gara, gần Crescent Mall." ;
+    re:address "22 Nguyễn Văn Linh, Quận 7, TP.HCM" ;
+    re:priceValue 40000000.0 ;
+    re:area 200 ;
+    re:txTypeId 2 ;
+    re:categoryId 3 ;
+    re:hasTransactionType re:txType_2 ;
+    re:hasCategory re:category_3 .

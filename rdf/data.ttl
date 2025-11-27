@@ -1,0 +1,44 @@
+
+@prefix re:   <https://example.com/realestate#> .
+@prefix ex:   <https://example.com/id/> .
+@prefix schema: <https://schema.org/> .
+@prefix geo:  <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:listing_1001 a re:Listing ;
+  re:title       "Căn hộ 2PN, Quận 1, full nội thất" ;
+  re:description "Căn hộ trung tâm, gần metro, tiện ích đầy đủ" ;
+  re:txType      "RENT" ;
+  re:status      "ACTIVE" ;
+  re:listedAt    "2025-10-10T10:00:00"^^xsd:dateTime ;
+  re:aboutProperty ex:prop_5001 ;
+  re:listedBy    ex:agent_909 ;
+  re:hasPrice    ex:price_1001 .
+
+ex:prop_5001 a re:Apartment ;
+  re:areaM2      "72.0"^^xsd:decimal ;
+  re:bedrooms    2 ;
+  re:bathrooms   2 ;
+  re:floor       15 ;
+  re:yearBuilt   "2019"^^xsd:gYear ;
+  re:hasLocation ex:loc_7001 ;
+  re:hasAmenity  ex:amenity_pool, ex:amenity_gym .
+
+ex:loc_7001 a re:Location ;
+  re:addressText "12 Lê Lợi, phường Bến Nghé, Quận 1, TP.HCM" ;
+  geo:lat        "10.776"^^xsd:decimal ;
+  geo:long       "106.700"^^xsd:decimal .
+
+ex:amenity_pool a re:Amenity ; rdfs:label "Swimming Pool" .
+ex:amenity_gym  a re:Amenity ; rdfs:label "Gym" .
+
+ex:agent_909 a re:Agent ;
+  re:agentName "Nguyễn Văn A" ;
+  re:phone     "0909xxxxxx" ;
+  re:email     "agentA@example.com" .
+
+ex:price_1001 a re:PriceSpec ;
+  re:priceValue "25000000"^^xsd:decimal ;
+  re:currency   "VND" ;
+  re:pricePeriod "/month" .

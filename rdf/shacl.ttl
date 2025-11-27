@@ -1,0 +1,32 @@
+
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix re: <https://example.com/realestate#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+re:ListingShape a sh:NodeShape ;
+  sh:targetClass re:Listing ;
+  sh:property [
+    sh:path re:title ;
+    sh:datatype xsd:string ;
+    sh:minCount 1
+  ] ;
+  sh:property [
+    sh:path re:hasPrice ;
+    sh:minCount 1
+  ] ;
+  sh:property [
+    sh:path re:status ;
+    sh:in ("ACTIVE" "SOLD" "RENTED")
+  ] .
+
+re:PriceShape a sh:NodeShape ;
+  sh:targetClass re:PriceSpec ;
+  sh:property [
+    sh:path re:priceValue ;
+    sh:datatype xsd:decimal ;
+    sh:minInclusive 0
+  ] ;
+  sh:property [
+    sh:path re:currency ;
+    sh:in ("VND" "USD")
+  ] .

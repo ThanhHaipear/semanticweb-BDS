@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://example.com/realestate#"
+         xml:base="https://example.com/realestate"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    
+    <owl:Ontology rdf:about="https://example.com/realestate"/>
+    
+    <!-- Lớp -->
+    <owl:Class rdf:about="https://example.com/realestate#Listing"/>
+    
+    <!-- Thuộc tính -->
+    <owl:DatatypeProperty rdf:about="https://example.com/realestate#title"/>
+    <owl:DatatypeProperty rdf:about="https://example.com/realestate#description"/>
+    <owl:DatatypeProperty rdf:about="https://example.com/realestate#priceValue"/>
+    <owl:DatatypeProperty rdf:about="https://example.com/realestate#address"/>
+    <owl:DatatypeProperty rdf:about="https://example.com/realestate#image"/>
+    <owl:DatatypeProperty rdf:about="https://example.com/realestate#txTypeId"/>
+    <owl:DatatypeProperty rdf:about="https://example.com/realestate#categoryId"/>
+    <owl:DatatypeProperty rdf:about="https://example.com/realestate#createdDate"/>
+</rdf:RDF>

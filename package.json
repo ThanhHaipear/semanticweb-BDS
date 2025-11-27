@@ -1,0 +1,17 @@
+{
+  "name": "semantic-real-estate-starter",
+  "version": "1.0.0",
+  "description": "This kit gives you: - Ontology: `rdf/ontology.ttl` - Sample data: `rdf/data.ttl` - SHACL: `rdf/shacl.ttl` - R2RML mapping (SQL -> RDF): `mapping/mapping.r2rml.ttl` - Frontend (HTML+JS) + Node proxy: `frontend/`",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
